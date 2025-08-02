@@ -1,0 +1,39 @@
+.dp{
+    width :200px;
+}
+
+.card{
+    border: 1px dotted blue;
+    width: 400px;
+    padding: 20px;
+    display: flex;
+    /* width : 450px; */
+    /* background: lightblue; */
+    justify-content: space-around;
+    margin: 0 auto;
+   
+    text-align: center;
+    border-bottom: 8px solid #d8cefe;
+    background-color: #ddebf8;
+    color: #2b2839;
+}
+
+/* .info{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+    justify-content: center;
+} */
+
+
+
+.italic{
+    font-style: italic;
+}
+
+
+body{
+    margin: 100px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
